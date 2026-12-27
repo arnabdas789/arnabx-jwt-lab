@@ -1,1 +1,8 @@
-{"name": "\ud83d\udd10 ArnabX JWT Lab", "short_name": "\ud83d\udd10 ArnabX JWT Lab", "start_url": "./", "display": "standalone"}
+{
+  "name": "Jwt Lab",
+  "short_name": "Jwt Lab",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
